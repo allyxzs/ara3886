@@ -1,0 +1,33 @@
+{
+ "n": 3886,
+ "name": "Accessible Meeting Planner",
+ "function": "planner of accessible meetings adaptations with steps, estimated costs and priorities",
+ "palette": "#bef264",
+ "layout": "bench",
+ "port": 38860,
+ "defaults": [
+  34.0,
+  6.0,
+  225.0,
+  8.0
+ ],
+ "result": [
+  7650.0,
+  5.67,
+  23.53,
+  42.0
+ ],
+ "inputs": [
+  "Adaptation steps planned",
+  "Weeks available",
+  "Estimated cost per step",
+  "Priority steps first"
+ ],
+ "outputs": [
+  "Total estimated cost",
+  "Steps per week",
+  "Priority share (%)",
+  "Days in the plan"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 28 #bef26445 16 28 16 18 20 V96 #bef26430 92 46 92 60 102 #bef26474 92 90 92 102 96 V20 #bef26492 16 75 16 60 28Z\" fill=\"#bef264\"/></svg>"
+}
